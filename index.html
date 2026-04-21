@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-i18n="meta.title">Профессиональный крауд-маркетинг — рост траста и позиций в Google</title>
+<meta name="description" data-i18n-attr="content" data-i18n="meta.desc" content="Крауд-маркетинг от настоящих профи: безопасные ссылки с активных форумов, рост траста сайта и стабильное продвижение в Google." />
+<meta property="og:title" data-i18n-attr="content" data-i18n="meta.ogTitle" content="Профессиональный крауд-маркетинг" />
+<meta property="og:description" data-i18n-attr="content" data-i18n="meta.ogDesc" content="Безопасные крауд-ссылки и рост позиций в Google от опытной команды." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </span>
+      <span>BRAND</span>
+    </a>
+    <nav class="nav-desktop">
+      <a href="#about" data-i18n="nav.about">Об услуге</a>
+      <a href="#cases" data-i18n="nav.cases">Примеры работ</a>
+      <a href="#pricing" data-i18n="nav.pricing">Тарифы</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
+    </nav>
+
+    <div class="header-tools">
+      <!-- Theme toggle -->
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <!-- Lang switch -->
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="ru" class="lang-btn is-active">RU</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+      <a href="#contact" class="btn btn-gradient btn-pill cta-desktop" data-i18n="cta.consult">Проконсультироваться</a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ MOBILE SIDEBAR ============ -->
+<div class="mobile-overlay" id="mobile-overlay" hidden></div>
+<aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu-head">
+    <span class="logo"><span class="logo-mark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+    </span><span>BRAND</span></span>
+    <button class="mobile-close" id="mobile-close" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-nav">
+    <a href="#about" data-i18n="nav.about">Об услуге</a>
+    <a href="#cases" data-i18n="nav.cases">Примеры работ</a>
+    <a href="#pricing" data-i18n="nav.pricing">Тарифы</a>
+    <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    <a href="#contact" data-i18n="nav.contact">Контакты</a>
+  </nav>
+  <div class="mobile-tools">
+    <button class="icon-btn" id="theme-toggle-mobile" aria-label="Toggle theme">
+      <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <div class="lang-switch">
+      <button data-lang="ru" class="lang-btn is-active">RU</button>
+      <button data-lang="en" class="lang-btn">EN</button>
+    </div>
+  </div>
+  <a href="#contact" class="btn btn-gradient btn-pill mobile-cta" data-i18n="cta.consult">Проконсультироваться</a>
+</aside>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero-wrap">
+  <div class="container">
+    <div class="hero">
+      <div class="hero-text">
+        <span class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg> <span data-i18n="hero.badge">Усильте свой бренд</span></span>
+        <h1 data-i18n-html="hero.title">Профессиональный <span class="text-accent-grad">Крауд Маркетинг</span>, который повысит траст сайта и результаты выдачи</h1>
+        <p data-i18n="hero.lead">Крауд-маркетинг от настоящих профи позволяет привлекать реальных пользователей, увеличивать трафик, укреплять доверие к бренду и получать безопасные ссылки с активных форумов — это стратегическое решение для стабильного роста в выдаче Google.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-dark btn-pill" data-i18n="hero.ctaPrimary">Заказать Крауд Маркетинг →</a>
+          <a href="#about" class="btn-link" data-i18n="hero.ctaSecondary">Подробнее →</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-network.jpg" alt="Network of crowd links" />
+        <div class="float-card float-tl">
+          <div class="muted" data-i18n="hero.stat1Label">Траст домена</div>
+          <div class="float-num">58.7 <span class="green">+13.9</span></div>
+        </div>
+        <div class="float-card float-br">
+          <div class="muted" data-i18n="hero.stat2Label">Качество ссылок</div>
+          <div class="float-num blue">98%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section container">
+  <div class="grid-2">
+    <div>
+      <h2 data-i18n-html="about.title">Что такое <span class="hl-coral">крауд маркетинг</span> и почему он важен для вашего бизнеса</h2>
+      <p class="muted mt-4" data-i18n="about.p1">Крауд-маркетинг — это не просто «ссылки с форумов» или случайные комментарии в обсуждениях. Это системная работа по созданию репутации, где каждый отзыв, совет или кейс работает на бренд.</p>
+      <p class="muted mt-4" data-i18n="about.p2">Для продвижения сайта это двойная выгода: растёт доверие к компании и улучшается видимость в Google.</p>
+      <a href="#contact" class="btn btn-gradient btn-pill mt-6" data-i18n="cta.consult">Проконсультироваться</a>
+    </div>
+    <div class="feature-list">
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+        <div><h3 data-i18n="about.f1Title">Естественные ссылки, усиливающие SEO</h3><p data-i18n="about.f1Text">Упоминания вашего бренда, формирующего здоровый профиль ссылок и улучшающего позиции в Google</p></div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div><h3 data-i18n="about.f2Title">Живой трафик от целевой аудитории</h3><p data-i18n="about.f2Text">Ваш сайт получает переходы от людей, уже ищущих решения или продукт в вашей нише</p></div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg></div>
+        <div><h3 data-i18n="about.f3Title">Рост узнаваемости и доверия</h3><p data-i18n="about.f3Text">Пользователи видят ваш бренд в реальных обсуждениях, отзывах и дискуссиях</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NICHES ============ -->
+<section class="section soft-bg">
+  <div class="container text-center">
+    <h2 data-i18n-html="niches.title">Опыт работы в <span class="big-num">50+</span> областях</h2>
+    <div class="niches"></div>
+  </div>
+</section>
+
+<!-- ============ SAFE LINKS ============ -->
+<section class="section container">
+  <div class="grid-2 align-center">
+    <img src="assets/growth-ribbons.jpg" alt="Ranking growth" loading="lazy" class="rounded-img" />
+    <div>
+      <div class="chip-row">
+        <span class="chip" data-i18n="safe.chip1">преимущество</span>
+        <span class="chip" data-i18n="safe.chip2">преимущество</span>
+        <span class="chip" data-i18n="safe.chip3">ещё преимущество</span>
+      </div>
+      <h2 class="mt-4" data-i18n="safe.title">Крауд-ссылки — безопасный путь к стабильному росту позиций в Google</h2>
+      <p class="muted mt-4" data-i18n="safe.text">В отличие от массовых закупок, крауд-ссылки основаны на естественности. Алгоритмы Google высоко оценивают живые обсуждения на форумах, где ссылки вписаны в контекст.</p>
+      <a href="#contact" class="btn btn-dark btn-pill mt-6" data-i18n="hero.ctaPrimary">Заказать Крауд Маркетинг →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS BAR ============ -->
+<section class="benefits-bar">
+  <div class="container benefits-inner">
+    <span class="benefit"><span class="diamond"></span> <span data-i18n="benefits.b1">Улучшение SEO</span></span>
+    <span class="benefit"><span class="diamond"></span> <span data-i18n="benefits.b2">Долгосрочный эффект</span></span>
+    <span class="benefit"><span class="diamond"></span> <span data-i18n="benefits.b3">Доверие к бренду</span></span>
+    <span class="benefit"><span class="diamond"></span> <span data-i18n="benefits.b4">Натуральность ссылок</span></span>
+    <span class="benefit"><span class="diamond"></span> <span data-i18n="benefits.b5">Усиление</span></span>
+  </div>
+</section>
+
+<!-- ============ WHEN TO BUY ============ -->
+<section class="section container">
+  <h2 class="text-center" data-i18n="when.title">Когда стоит купить крауд-ссылки</h2>
+  <div class="cards-grid mt-10" id="when-cards"></div>
+</section>
+
+<!-- ============ HOW WE WORK ============ -->
+<section class="section soft-bg">
+  <div class="container">
+    <h2 class="text-center" data-i18n-html="how.title">Как мы создаём крауд-маркетинг, который <span class="hl-coral">приносит результат</span></h2>
+    <p class="muted text-center mt-4 max-w-3" data-i18n="how.text">После аудита ниши и анализа конкурентов формируется стратегия размещения ссылок. Подбираются релевантные форумы, создаются нативные комментарии, тестируются анкоры.</p>
+    <div class="steps-grid mt-10" id="steps-grid"></div>
+  </div>
+</section>
+
+<!-- ============ GEO ============ -->
+<section class="section container">
+  <div class="text-center">
+    <h2 data-i18n="geo.title">Работаем с разными географиями ниши и языками</h2>
+    <p class="muted mt-2" data-i18n="geo.sub">40+ стран</p>
+  </div>
+  <div class="countries mt-8" id="countries"></div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section id="cases" class="section soft-bg">
+  <div class="container">
+    <h2 class="text-center" data-i18n="results.title">С нами результативно</h2>
+    <div class="result-row mt-10">
+      <img src="assets/chat-network.jpg" alt="Native comments" loading="lazy" class="rounded-img" />
+      <div>
+        <h3 data-i18n="results.r1Title">Написание нативных комментариев с контекстом</h3>
+        <p class="muted mt-3" data-i18n="results.r1Text">Каждый отзыв или совет — это не реклама, а естественная часть дискуссии. Мы формируем тексты, которые передают реальный опыт пользователей.</p>
+      </div>
+    </div>
+    <div class="result-row reverse mt-10">
+      <img src="assets/growth-ribbons.jpg" alt="Anchor control" loading="lazy" class="rounded-img" />
+      <div>
+        <h3 data-i18n="results.r2Title">Контроль релевантности и анкоров</h3>
+        <p class="muted mt-3" data-i18n="results.r2Text">Мы внимательно составляем анкор-лист, подбирая формулировки, которые соответствуют теме обсуждения.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section id="pricing" class="section container">
+  <div class="text-center">
+    <h2 data-i18n-html="why.title">Почему крауд-маркетинг у нас — <span class="hl-green">это выгодно</span></h2>
+    <p class="muted mt-4 max-w-3" data-i18n="why.text">Мы объединяем опыт, оптимизацию процессов и честную ценовую политику. Все форумные ссылки размещаются вручную — без автоматизации.</p>
+  </div>
+  <div class="why-grid mt-10" id="why-grid"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact-wrap">
+  <div class="container contact">
+    <div>
+      <span class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4.5 16.5l-2 5.5 5.5-2"/><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4z"/></svg> <span data-i18n="contact.badge">Готовы поднять сайт в поиске?</span></span>
+      <h2 class="mt-4" data-i18n-html="contact.title">Закажите крауд-маркетинг <span class="text-accent-grad">уже сегодня</span></h2>
+      <p class="mt-4 light" data-i18n="contact.text">Если вы хотите заказать крауд-ссылки, оставьте заявку на сайте или свяжитесь с нами в Telegram, Viber или WhatsApp.</p>
+      <div class="socials mt-6">
+        <a href="#" class="social-btn">📞</a>
+        <a href="#" class="social-btn">✈️</a>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <input type="text" name="name" data-i18n-attr="placeholder" data-i18n="contact.name" placeholder="Имя" required />
+      <input type="tel" name="phone" data-i18n-attr="placeholder" data-i18n="contact.phone" placeholder="+998 91 234 56 78" required />
+      <input type="text" name="messenger" data-i18n-attr="placeholder" data-i18n="contact.messenger" placeholder="Telegram или WhatsApp (необязательно)" />
+      <button type="submit" class="btn btn-dark" data-i18n="contact.submit">Заказать Крауд Маркетинг</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="section faq-section">
+  <div class="text-center">
+    <span class="hl-green faq-tag">FAQ</span>
+    <h2 class="mt-4" data-i18n="faq.title">Часто задаваемые вопросы</h2>
+  </div>
+  <div class="faq-list mt-8" id="faq-list"></div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </span>
+      <span>BRAND</span>
+    </a>
+    <p class="muted small"><span data-i18n="footer.copy">© BRAND. Все права защищены.</span> <span id="year"></span></p>
+    <div class="footer-links">
+      <a href="#" data-i18n="footer.policy">Политика</a>
+      <a href="#contact" data-i18n="nav.contact">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
